@@ -1,0 +1,6 @@
+{
+  "name": "CraftPilot",
+  "description": "Architecte IA pour concevoir des serveurs Minecraft via Modrinth et déployer automatiquement sur un panel Pterodactyl.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

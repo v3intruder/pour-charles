@@ -1,0 +1,171 @@
+[
+  {
+    "id": "17313036-9446-4d44-82d3-027ac39ce145",
+    "name": "Antique Runes: Medieval RPG",
+    "createdAt": "2026-11-27T14:43:15.115Z",
+    "prompt": "Un serveur survie RPG médiéval moddé avec donjons",
+    "summary": "Serveur préparé directement à partir du modpack Modrinth \"Antique Runes: Medieval RPG\" (fabric 1.21.1) sans recours à l’IA.",
+    "mcVersion": "1.21.1",
+    "loader": "fabric",
+    "loaderVersion": "0.16.10",
+    "javaVersion": 21,
+    "recommendedRamMb": 6144,
+    "maxPlayers": 20,
+    "pterodactylEggPreset": "Fabric (Minecraft Java)",
+    "serverJar": {
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "filename": "server.jar",
+      "downloadUrl": "https://meta.fabricmc.net/v2/versions/loader/1.21.1/0.20.1/1.1.2/server/jar",
+      "sourceName": "FabricMC Meta API",
+      "buildOrVersion": "0.20.1 (installer 1.1.2)",
+      "requiresInstallerStep": false,
+      "notes": "JAR serveur tout-en-un officiel Fabric 0.20.1 pour Minecraft 1.21.1 (nommé server.jar)."
+    },
+    "inspirations": [
+      {
+        "name": "Antique Runes: Medieval RPG",
+        "sourceType": "modrinth_modpack",
+        "url": "https://modrinth.com/modpack/antique-runes",
+        "summary": "Get ready for a unique Medieval RPG modpack, featuring many new armors & tools. And also features, such as leveling, bosses, quests, dungeons and many more!",
+        "keyTakeaways": [
+          "Base complète fabric 1.21.1 vérifiée sur Modrinth"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/qhWSgdah/1a26655293f8e05646a7b67feabce0fcce92af65_96.webp"
+      }
+    ],
+    "packages": [
+      {
+        "projectId": "qhWSgdah",
+        "slug": "antique-runes",
+        "title": "Antique Runes: Medieval RPG",
+        "description": "Get ready for a unique Medieval RPG modpack, featuring many new armors & tools. And also features, such as leveling, bosses, quests, dungeons and many more!",
+        "iconUrl": "https://cdn.modrinth.com/data/qhWSgdah/1a26655293f8e05646a7b67feabce0fcce92af65_96.webp",
+        "projectType": "modpack",
+        "side": "server_and_client",
+        "clientSide": "required",
+        "serverSide": "required",
+        "downloads": 8949,
+        "versionId": "Kxnp8LjA",
+        "versionNumber": "2.0.0",
+        "filename": "Antique_Runes_Medieval_RPG_2.0.0.mrpack",
+        "downloadUrl": "https://cdn.modrinth.com/data/qhWSgdah/versions/Kxnp8LjA/Antique%20Runes%20Medieval%20RPG%202.0.0.mrpack",
+        "fileSizeBytes": 6602738,
+        "sha1": "60b2e1776cedeb3fff7ea9ae3c558dffa9258744",
+        "targetDirectory": "/modpacks",
+        "installRole": "modpack",
+        "reason": "Modpack existant sélectionné directement sur Modrinth",
+        "dependencies": [],
+        "modrinthUrl": "https://modrinth.com/modpack/antique-runes"
+      },
+      {
+        "projectId": "uXXizFIs",
+        "slug": "ferrite-core",
+        "title": "FerriteCore",
+        "description": "Memory usage optimizations",
+        "iconUrl": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp",
+        "projectType": "mod",
+        "side": "server_and_client",
+        "clientSide": "optional",
+        "serverSide": "optional",
+        "downloads": 170806495,
+        "versionId": "sOzRw3CG",
+        "versionNumber": "7.0.3-fabric",
+        "filename": "ferritecore-7.0.3-fabric.jar",
+        "downloadUrl": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+        "fileSizeBytes": 123450,
+        "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
+        "targetDirectory": "/mods",
+        "installRole": "optimization",
+        "reason": "Optimisation mémoire serveur compatible",
+        "dependencies": [],
+        "modrinthUrl": "https://modrinth.com/mod/ferrite-core"
+      },
+      {
+        "projectId": "l6YH9Als",
+        "slug": "spark",
+        "title": "spark",
+        "description": "spark is a performance profiler for Minecraft clients, servers and proxies.",
+        "iconUrl": "https://cdn.modrinth.com/data/l6YH9Als/61a777dd08a8447ac93e8b6372e6d27d48cd1e1a_96.webp",
+        "projectType": "mod",
+        "side": "server_and_client",
+        "clientSide": "optional",
+        "serverSide": "optional",
+        "downloads": 24753884,
+        "versionId": "cALUj9l1",
+        "versionNumber": "1.10.109-fabric",
+        "filename": "spark-1.10.109-fabric.jar",
+        "downloadUrl": "https://cdn.modrinth.com/data/l6YH9Als/versions/cALUj9l1/spark-1.10.109-fabric.jar",
+        "fileSizeBytes": 3609981,
+        "sha1": "eff42cbeee6fe9a7f3c57031c23200256366dcd1",
+        "targetDirectory": "/mods",
+        "installRole": "optimization",
+        "reason": "Profilage et diagnostic TPS serveur",
+        "dependencies": [],
+        "modrinthUrl": "https://modrinth.com/mod/spark"
+      }
+    ],
+    "clientOnlyPackages": [],
+    "clientChecklist": [
+      {
+        "title": "Modpack Antique Runes: Medieval RPG (FABRIC 1.21.1)",
+        "detail": "Installez exactement ce modpack via Modrinth App ou Prism Launcher pour rejoindre le serveur sans erreur de version.",
+        "url": "https://modrinth.com/modpack/antique-runes",
+        "required": true
+      }
+    ],
+    "startupVariables": {
+      "MINECRAFT_VERSION": "1.21.1",
+      "SERVER_JARFILE": "server.jar",
+      "FABRIC_VERSION": "0.16.10",
+      "LOADER_VERSION": "0.16.10",
+      "BUILD_NUMBER": "latest"
+    },
+    "files": [
+      {
+        "path": "/server.properties",
+        "content": "# Généré automatiquement par CraftPilot pour Pterodactyl\nmotd=Antique Runes: Medieval RPG\nmax-players=20\ndifficulty=normal\ngamemode=survival\nonline-mode=true\nwhite-list=false\npvp=true\nview-distance=10\nsimulation-distance=8\nenable-command-block=true\nspawn-protection=16\nmax-tick-time=60000\nsync-chunk-writes=true\nallow-flight=true\nlevel-name=world\nserver-port=25565",
+        "description": "Configuration principale du serveur Minecraft",
+        "language": "properties"
+      },
+      {
+        "path": "/eula.txt",
+        "content": "# Acceptation automatique de la licence Minecraft EULA (https://aka.ms/MinecraftEULA)\n# Date : 2026-11-27T14:43:15.114Z\neula=true",
+        "description": "Acceptation de l’EULA Mojang pour le démarrage automatique",
+        "language": "text"
+      },
+      {
+        "path": "/ops.json",
+        "content": "[]",
+        "description": "Liste des administrateurs OP du serveur",
+        "language": "json"
+      },
+      {
+        "path": "/whitelist.json",
+        "content": "[]",
+        "description": "Liste blanche des joueurs autorisés",
+        "language": "json"
+      },
+      {
+        "path": "/pterodactyl-startup.json",
+        "content": "{\n  \"eggPreset\": \"fabric (1.21.1)\",\n  \"javaVersion\": 21,\n  \"recommendedMemoryMb\": 6144,\n  \"jvmFlags\": \"-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5\",\n  \"variables\": {\n    \"MINECRAFT_VERSION\": \"1.21.1\",\n    \"SERVER_JARFILE\": \"server.jar\",\n    \"FABRIC_VERSION\": \"0.16.10\",\n    \"LOADER_VERSION\": \"0.16.10\",\n    \"BUILD_NUMBER\": \"latest\"\n  }\n}",
+        "description": "Variables Egg Pterodactyl et paramètres JVM optimisés",
+        "language": "json"
+      },
+      {
+        "path": "/pterodactyl-install.sh",
+        "content": "#!/usr/bin/env bash\nset -euo pipefail\n\n# Script d'installation Pterodactyl — Antique Runes: Medieval RPG\n# Minecraft 1.21.1 | Loader: fabric | Java 21\n\nmkdir -p mods plugins world/datapacks modpacks config\n\necho \"Téléchargement du lanceur serveur (FabricMC Meta API - 0.20.1 (installer 1.1.2)) vers server.jar...\"\ncurl -fL --retry 3 -o \"server.jar\" \"https://meta.fabricmc.net/v2/versions/loader/1.21.1/0.20.1/1.1.2/server/jar\"\n\necho \"Téléchargement de Antique Runes: Medieval RPG (2.0.0)...\"\ncurl -fL --retry 3 -o \"modpacks/Antique_Runes_Medieval_RPG_2.0.0.mrpack\" \"https://cdn.modrinth.com/data/qhWSgdah/versions/Kxnp8LjA/Antique%20Runes%20Medieval%20RPG%202.0.0.mrpack\"\necho \"Téléchargement de FerriteCore (7.0.3-fabric)...\"\ncurl -fL --retry 3 -o \"mods/ferritecore-7.0.3-fabric.jar\" \"https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar\"\necho \"Téléchargement de spark (1.10.109-fabric)...\"\ncurl -fL --retry 3 -o \"mods/spark-1.10.109-fabric.jar\" \"https://cdn.modrinth.com/data/l6YH9Als/versions/cALUj9l1/spark-1.10.109-fabric.jar\"\n\necho \"Installation complète du serveur et des paquets Modrinth terminée.\"",
+        "description": "Script de déploiement complet (server.jar + paquets Modrinth)",
+        "language": "bash"
+      },
+      {
+        "path": "/GUIDE_JOUEURS.md",
+        "content": "# Guide d'installation Joueurs — Antique Runes: Medieval RPG\n\n- **Version Minecraft** : 1.21.1\n- **Loader requis côté joueur** : FABRIC\n\n## 1. Pré-requis client\n- [OBLIGATOIRE] **Modpack Antique Runes: Medieval RPG (FABRIC 1.21.1)** : Installez exactement ce modpack via Modrinth App ou Prism Launcher pour rejoindre le serveur sans erreur de version. (https://modrinth.com/modpack/antique-runes)\n\n## 2. Mods requis sur le PC du joueur (synchronisés avec le serveur)\n- **Antique Runes: Medieval RPG** (2.0.0) — https://modrinth.com/modpack/antique-runes\n- **FerriteCore** (7.0.3-fabric) — https://modrinth.com/mod/ferrite-core\n- **spark** (1.10.109-fabric) — https://modrinth.com/mod/spark",
+        "description": "Instructions exactes à partager aux joueurs pour rejoindre",
+        "language": "markdown"
+      }
+    ],
+    "groundingSources": [],
+    "compatibilityNotes": []
+  }
+]

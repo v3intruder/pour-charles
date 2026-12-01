@@ -1,0 +1,27 @@
+{
+  "username": "administrateur",
+  "connection": {
+    "mode": "sandbox",
+    "connected": true,
+    "serverId": "mc-test-administrateur",
+    "serverName": "Panel de test personnel · @administrateur",
+    "powerState": "offline",
+    "allocation": "test.administrateur.nexus.local:25565",
+    "memoryLimitMb": 8192,
+    "diskLimitMb": 25600,
+    "cpuLimitPct": 400
+  },
+  "files": {
+    "/server.properties": {
+      "content": "# Panel de test personnel Nexus (@administrateur)\nserver-port=25565\nmotd=Serveur de test @administrateur\n",
+      "sizeBytes": 85,
+      "modifiedAt": "2026-11-30T18:45:58.895Z",
+      "source": "initial"
+    }
+  },
+  "startupVariables": {
+    "MINECRAFT_VERSION": "1.21.1",
+    "SERVER_JARFILE": "server.jar"
+  },
+  "updatedAt": "2026-11-30T18:45:58.895Z"
+}

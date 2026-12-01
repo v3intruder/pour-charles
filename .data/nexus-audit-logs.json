@@ -1,0 +1,22 @@
+[
+  {
+    "id": "log-1795808914540-7613b1",
+    "timestamp": "2026-11-27T19:48:34.540Z",
+    "actorType": "admin",
+    "actorName": "ADMINISTRATEUR",
+    "category": "auth",
+    "action": "Tentative de connexion administrateur refusée",
+    "status": "error",
+    "details": "Identifiant ou mot de passe administrateur incorrect."
+  },
+  {
+    "id": "log-1795808903174-04bc81",
+    "timestamp": "2026-11-27T19:48:23.174Z",
+    "actorType": "admin",
+    "actorName": "ADMINISTRATEUR",
+    "category": "auth",
+    "action": "Tentative de connexion administrateur refusée",
+    "status": "error",
+    "details": "Identifiant ou mot de passe administrateur incorrect."
+  }
+]
